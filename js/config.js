@@ -1,0 +1,9 @@
+const CONFIG = {
+    API_URL: "YOUR_GOOGLE_APPS_SCRIPT_URL",
+
+    DEFAULT_SHEET: "Sheet1",
+
+    PAGE_SIZE: 100,
+
+    REQUEST_TIMEOUT: 15000
+};
